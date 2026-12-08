@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom"
 import { motion } from "framer-motion"
+import { POPULATION_YEAR } from '../data/meta'
 
 
 function CountryDetail({ country, isDay }) {
@@ -27,7 +28,7 @@ function CountryDetail({ country, isDay }) {
                     </div>
                     <div className="country-detail-body">
                         <p><strong>Native Name:</strong> &nbsp; {country.nativeName}</p>
-                        <p><strong>Population:</strong> &nbsp; {country.population}</p>
+                        <p><strong>Population ({POPULATION_YEAR}):</strong> &nbsp; {country.population}</p>
                         <p><strong>Region:</strong> &nbsp; {country.region}</p>
                         <p><strong>Sub Region:</strong> &nbsp; {country.subregion}</p>
                         <p><strong>Capital:</strong> &nbsp; {country.capital}</p>

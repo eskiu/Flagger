@@ -1,33 +1,17 @@
 import { useEffect, useState } from "react"
+import countries from "../data/countries.json"
 
 function Filter({ isDay, setCountries }) {
 
-    const [searching, setSearching] = useState([]);
-    const [search, setSearch] = useState([]);
-    const [continent, setContinent] = useState([]);
-
-    const fetchCountryData = async () => {
-        const response = await fetch('https://restcountries.com/v2/all');
-        const data = await response.json();
-        setSearch(data);
-    }
+    const [searching, setSearching] = useState("");
+    const [continent, setContinent] = useState("All");
 
     useEffect(() => {
-        fetchCountryData();
-    }, [])
-
-    useEffect(() => {
-        setCountries(search.filter((country) => { return ((country.translations.es).toLowerCase()).includes(searching) }));
-
-    }, [searching])
-
-    useEffect(() => {
-        if (continent !== "All") {
-            setCountries(search.filter((country) => { return country.region === continent }));
-        } else {
-            setCountries(search);
-        }
-    }, [continent])
+        setCountries(countries.filter((country) =>
+            (continent === "All" || country.region === continent) &&
+            country.translations.es.toLowerCase().includes(searching)
+        ));
+    }, [searching, continent, setCountries])
 
 
     return (
@@ -37,7 +21,7 @@ function Filter({ isDay, setCountries }) {
                     <input type="text" name="text" onChange={(e) => setSearching(e.target.value.toLowerCase())} placeholder="Search" className={isDay ? "light-mode-text light-mode-elmnt" : "dark-mode-text dark-mode-elmnt"} />
                 </div>
                 <div className="filter-region">
-                    <select onChange={(e) => setContinent(e.target.value)} className={isDay ? " light-mode-text light-mode-elmnt" : "dark-mode-text dark-mode-elmnt"}>
+                    <select value={continent} onChange={(e) => setContinent(e.target.value)} className={isDay ? " light-mode-text light-mode-elmnt" : "dark-mode-text dark-mode-elmnt"}>
                         <option value="" disabled>Filter by Region</option>
                         <option value="All">All Regions</option>
                         <option value="Africa">Africa</option>

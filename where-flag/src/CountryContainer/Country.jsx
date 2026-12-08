@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom"
 import { motion } from "framer-motion"
+import { POPULATION_YEAR } from '../data/meta'
 
 function Country({ country, isDay }) {
 
@@ -14,7 +15,7 @@ function Country({ country, isDay }) {
                 <div className={isDay ? "bodycard light-mode-text" : "bodycard dark-mode-text"}>
                     <h3>{country.translations.es}</h3>
                     <div className="textBodyCard">
-                        <p>Population: {country.population}</p>
+                        <p>Population ({POPULATION_YEAR}): {country.population}</p>
                         <p>Region: {country.region}</p>
                         <p>Capital: {country.capital}</p>
                     </div>

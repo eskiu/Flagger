@@ -1,0 +1,4757 @@
+[
+ {
+  "name": "Afghanistan",
+  "alpha2Code": "AF",
+  "nativeName": "افغانستان",
+  "population": 38928341,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": "Kabul",
+  "topLevelDomain": [
+   ".af"
+  ],
+  "translations": {
+   "es": "Afganistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/af.png",
+   "svg": "https://flagcdn.com/af.svg"
+  }
+ },
+ {
+  "name": "Åland Islands",
+  "alpha2Code": "AX",
+  "nativeName": "Åland",
+  "population": 28875,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Mariehamn",
+  "topLevelDomain": [
+   ".ax"
+  ],
+  "translations": {
+   "es": "Alandia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ax.png",
+   "svg": "https://flagcdn.com/ax.svg"
+  }
+ },
+ {
+  "name": "Albania",
+  "alpha2Code": "AL",
+  "nativeName": "Shqipëria",
+  "population": 2837743,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Tirana",
+  "topLevelDomain": [
+   ".al"
+  ],
+  "translations": {
+   "es": "Albania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/al.png",
+   "svg": "https://flagcdn.com/al.svg"
+  }
+ },
+ {
+  "name": "Algeria",
+  "alpha2Code": "DZ",
+  "nativeName": "الجزائر",
+  "population": 43851043,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": "Algiers",
+  "topLevelDomain": [
+   ".dz"
+  ],
+  "translations": {
+   "es": "Argelia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/dz.png",
+   "svg": "https://flagcdn.com/dz.svg"
+  }
+ },
+ {
+  "name": "American Samoa",
+  "alpha2Code": "AS",
+  "nativeName": "American Samoa",
+  "population": 55197,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": "Pago Pago",
+  "topLevelDomain": [
+   ".as"
+  ],
+  "translations": {
+   "es": "Samoa Americana"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/as.png",
+   "svg": "https://flagcdn.com/as.svg"
+  }
+ },
+ {
+  "name": "Andorra",
+  "alpha2Code": "AD",
+  "nativeName": "Andorra",
+  "population": 77265,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Andorra la Vella",
+  "topLevelDomain": [
+   ".ad"
+  ],
+  "translations": {
+   "es": "Andorra"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ad.png",
+   "svg": "https://flagcdn.com/ad.svg"
+  }
+ },
+ {
+  "name": "Angola",
+  "alpha2Code": "AO",
+  "nativeName": "Angola",
+  "population": 32866268,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": "Luanda",
+  "topLevelDomain": [
+   ".ao"
+  ],
+  "translations": {
+   "es": "Angola"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ao.png",
+   "svg": "https://flagcdn.com/ao.svg"
+  }
+ },
+ {
+  "name": "Anguilla",
+  "alpha2Code": "AI",
+  "nativeName": "Anguilla",
+  "population": 13452,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "The Valley",
+  "topLevelDomain": [
+   ".ai"
+  ],
+  "translations": {
+   "es": "Anguilla"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ai.png",
+   "svg": "https://flagcdn.com/ai.svg"
+  }
+ },
+ {
+  "name": "Antarctica",
+  "alpha2Code": "AQ",
+  "nativeName": "Antarctica",
+  "population": 1000,
+  "region": "Polar",
+  "subregion": "",
+  "capital": "",
+  "topLevelDomain": [
+   ".aq"
+  ],
+  "translations": {
+   "es": "Antártida"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/aq.png",
+   "svg": "https://flagcdn.com/aq.svg"
+  }
+ },
+ {
+  "name": "Antigua and Barbuda",
+  "alpha2Code": "AG",
+  "nativeName": "Antigua and Barbuda",
+  "population": 97928,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Saint John's",
+  "topLevelDomain": [
+   ".ag"
+  ],
+  "translations": {
+   "es": "Antigua y Barbuda"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ag.png",
+   "svg": "https://flagcdn.com/ag.svg"
+  }
+ },
+ {
+  "name": "Argentina",
+  "alpha2Code": "AR",
+  "nativeName": "Argentina",
+  "population": 45376763,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Buenos Aires",
+  "topLevelDomain": [
+   ".ar"
+  ],
+  "translations": {
+   "es": "Argentina"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ar.png",
+   "svg": "https://flagcdn.com/ar.svg"
+  }
+ },
+ {
+  "name": "Armenia",
+  "alpha2Code": "AM",
+  "nativeName": "Հայաստան",
+  "population": 2963234,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Yerevan",
+  "topLevelDomain": [
+   ".am"
+  ],
+  "translations": {
+   "es": "Armenia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/am.png",
+   "svg": "https://flagcdn.com/am.svg"
+  }
+ },
+ {
+  "name": "Aruba",
+  "alpha2Code": "AW",
+  "nativeName": "Aruba",
+  "population": 106766,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Oranjestad",
+  "topLevelDomain": [
+   ".aw"
+  ],
+  "translations": {
+   "es": "Aruba"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/aw.png",
+   "svg": "https://flagcdn.com/aw.svg"
+  }
+ },
+ {
+  "name": "Australia",
+  "alpha2Code": "AU",
+  "nativeName": "Australia",
+  "population": 25687041,
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "capital": "Canberra",
+  "topLevelDomain": [
+   ".au"
+  ],
+  "translations": {
+   "es": "Australia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/au.png",
+   "svg": "https://flagcdn.com/au.svg"
+  }
+ },
+ {
+  "name": "Austria",
+  "alpha2Code": "AT",
+  "nativeName": "Österreich",
+  "population": 8917205,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": "Vienna",
+  "topLevelDomain": [
+   ".at"
+  ],
+  "translations": {
+   "es": "Austria"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/at.png",
+   "svg": "https://flagcdn.com/at.svg"
+  }
+ },
+ {
+  "name": "Azerbaijan",
+  "alpha2Code": "AZ",
+  "nativeName": "Azərbaycan",
+  "population": 10110116,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Baku",
+  "topLevelDomain": [
+   ".az"
+  ],
+  "translations": {
+   "es": "Azerbaiyán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/az.png",
+   "svg": "https://flagcdn.com/az.svg"
+  }
+ },
+ {
+  "name": "Bahamas",
+  "alpha2Code": "BS",
+  "nativeName": "Bahamas",
+  "population": 393248,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Nassau",
+  "topLevelDomain": [
+   ".bs"
+  ],
+  "translations": {
+   "es": "Bahamas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bs.png",
+   "svg": "https://flagcdn.com/bs.svg"
+  }
+ },
+ {
+  "name": "Bahrain",
+  "alpha2Code": "BH",
+  "nativeName": "‏البحرين",
+  "population": 1701583,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Manama",
+  "topLevelDomain": [
+   ".bh"
+  ],
+  "translations": {
+   "es": "Bahrein"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bh.png",
+   "svg": "https://flagcdn.com/bh.svg"
+  }
+ },
+ {
+  "name": "Bangladesh",
+  "alpha2Code": "BD",
+  "nativeName": "Bangladesh",
+  "population": 164689383,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": "Dhaka",
+  "topLevelDomain": [
+   ".bd"
+  ],
+  "translations": {
+   "es": "Bangladesh"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bd.png",
+   "svg": "https://flagcdn.com/bd.svg"
+  }
+ },
+ {
+  "name": "Barbados",
+  "alpha2Code": "BB",
+  "nativeName": "Barbados",
+  "population": 287371,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Bridgetown",
+  "topLevelDomain": [
+   ".bb"
+  ],
+  "translations": {
+   "es": "Barbados"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bb.png",
+   "svg": "https://flagcdn.com/bb.svg"
+  }
+ },
+ {
+  "name": "Belarus",
+  "alpha2Code": "BY",
+  "nativeName": "Белару́сь",
+  "population": 9398861,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": "Minsk",
+  "topLevelDomain": [
+   ".by"
+  ],
+  "translations": {
+   "es": "Bielorrusia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/by.png",
+   "svg": "https://flagcdn.com/by.svg"
+  }
+ },
+ {
+  "name": "Belgium",
+  "alpha2Code": "BE",
+  "nativeName": "België",
+  "population": 11555997,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": "Brussels",
+  "topLevelDomain": [
+   ".be"
+  ],
+  "translations": {
+   "es": "Bélgica"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/be.png",
+   "svg": "https://flagcdn.com/be.svg"
+  }
+ },
+ {
+  "name": "Belize",
+  "alpha2Code": "BZ",
+  "nativeName": "Belize",
+  "population": 397621,
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": "Belmopan",
+  "topLevelDomain": [
+   ".bz"
+  ],
+  "translations": {
+   "es": "Belice"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bz.png",
+   "svg": "https://flagcdn.com/bz.svg"
+  }
+ },
+ {
+  "name": "Benin",
+  "alpha2Code": "BJ",
+  "nativeName": "Bénin",
+  "population": 12123198,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Porto-Novo",
+  "topLevelDomain": [
+   ".bj"
+  ],
+  "translations": {
+   "es": "Benín"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bj.png",
+   "svg": "https://flagcdn.com/bj.svg"
+  }
+ },
+ {
+  "name": "Bermuda",
+  "alpha2Code": "BM",
+  "nativeName": "Bermuda",
+  "population": 63903,
+  "region": "Americas",
+  "subregion": "Northern America",
+  "capital": "Hamilton",
+  "topLevelDomain": [
+   ".bm"
+  ],
+  "translations": {
+   "es": "Bermudas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bm.png",
+   "svg": "https://flagcdn.com/bm.svg"
+  }
+ },
+ {
+  "name": "Bhutan",
+  "alpha2Code": "BT",
+  "nativeName": "ʼbrug-yul",
+  "population": 771612,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": "Thimphu",
+  "topLevelDomain": [
+   ".bt"
+  ],
+  "translations": {
+   "es": "Bután"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bt.png",
+   "svg": "https://flagcdn.com/bt.svg"
+  }
+ },
+ {
+  "name": "Bolivia (Plurinational State of)",
+  "alpha2Code": "BO",
+  "nativeName": "Bolivia",
+  "population": 11673029,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Sucre",
+  "topLevelDomain": [
+   ".bo"
+  ],
+  "translations": {
+   "es": "Bolivia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bo.png",
+   "svg": "https://flagcdn.com/bo.svg"
+  }
+ },
+ {
+  "name": "Bonaire, Sint Eustatius and Saba",
+  "alpha2Code": "BQ",
+  "nativeName": "Bonaire",
+  "population": 17408,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Kralendijk",
+  "topLevelDomain": [
+   ".an",
+   ".nl"
+  ],
+  "translations": {
+   "es": "Bonaire, Sint Eustatius and Saba"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bq.png",
+   "svg": "https://flagcdn.com/bq.svg"
+  }
+ },
+ {
+  "name": "Bosnia and Herzegovina",
+  "alpha2Code": "BA",
+  "nativeName": "Bosna i Hercegovina",
+  "population": 3280815,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Sarajevo",
+  "topLevelDomain": [
+   ".ba"
+  ],
+  "translations": {
+   "es": "Bosnia y Herzegovina"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ba.png",
+   "svg": "https://flagcdn.com/ba.svg"
+  }
+ },
+ {
+  "name": "Botswana",
+  "alpha2Code": "BW",
+  "nativeName": "Botswana",
+  "population": 2351625,
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "capital": "Gaborone",
+  "topLevelDomain": [
+   ".bw"
+  ],
+  "translations": {
+   "es": "Botswana"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bw.png",
+   "svg": "https://flagcdn.com/bw.svg"
+  }
+ },
+ {
+  "name": "Bouvet Island",
+  "alpha2Code": "BV",
+  "nativeName": "Bouvetøya",
+  "population": 0,
+  "region": "Polar",
+  "subregion": "",
+  "capital": "",
+  "topLevelDomain": [
+   ".bv"
+  ],
+  "translations": {
+   "es": "Isla Bouvet"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bv.png",
+   "svg": "https://flagcdn.com/bv.svg"
+  }
+ },
+ {
+  "name": "Brazil",
+  "alpha2Code": "BR",
+  "nativeName": "Brasil",
+  "population": 212559409,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Brasília",
+  "topLevelDomain": [
+   ".br"
+  ],
+  "translations": {
+   "es": "Brasil"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/br.png",
+   "svg": "https://flagcdn.com/br.svg"
+  }
+ },
+ {
+  "name": "British Indian Ocean Territory",
+  "alpha2Code": "IO",
+  "nativeName": "British Indian Ocean Territory",
+  "population": 3000,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Diego Garcia",
+  "topLevelDomain": [
+   ".io"
+  ],
+  "translations": {
+   "es": "Territorio Británico del Océano Índico"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/io.png",
+   "svg": "https://flagcdn.com/io.svg"
+  }
+ },
+ {
+  "name": "United States Minor Outlying Islands",
+  "alpha2Code": "UM",
+  "nativeName": "United States Minor Outlying Islands",
+  "population": 300,
+  "region": "Americas",
+  "subregion": "Northern America",
+  "capital": "",
+  "topLevelDomain": [
+   ".us"
+  ],
+  "translations": {
+   "es": "Islas Ultramarinas Menores de Estados Unidos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/um.png",
+   "svg": "https://flagcdn.com/um.svg"
+  }
+ },
+ {
+  "name": "Virgin Islands (British)",
+  "alpha2Code": "VG",
+  "nativeName": "British Virgin Islands",
+  "population": 30237,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Road Town",
+  "topLevelDomain": [
+   ".vg"
+  ],
+  "translations": {
+   "es": "Islas Vírgenes del Reino Unido"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/vg.png",
+   "svg": "https://flagcdn.com/vg.svg"
+  }
+ },
+ {
+  "name": "Virgin Islands (U.S.)",
+  "alpha2Code": "VI",
+  "nativeName": "Virgin Islands of the United States",
+  "population": 106290,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Charlotte Amalie",
+  "topLevelDomain": [
+   ".vi"
+  ],
+  "translations": {
+   "es": "Islas Vírgenes de los Estados Unidos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/vi.png",
+   "svg": "https://flagcdn.com/vi.svg"
+  }
+ },
+ {
+  "name": "Brunei Darussalam",
+  "alpha2Code": "BN",
+  "nativeName": "Negara Brunei Darussalam",
+  "population": 437483,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": "Bandar Seri Begawan",
+  "topLevelDomain": [
+   ".bn"
+  ],
+  "translations": {
+   "es": "Brunei"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bn.png",
+   "svg": "https://flagcdn.com/bn.svg"
+  }
+ },
+ {
+  "name": "Bulgaria",
+  "alpha2Code": "BG",
+  "nativeName": "България",
+  "population": 6927288,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": "Sofia",
+  "topLevelDomain": [
+   ".bg"
+  ],
+  "translations": {
+   "es": "Bulgaria"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bg.png",
+   "svg": "https://flagcdn.com/bg.svg"
+  }
+ },
+ {
+  "name": "Burkina Faso",
+  "alpha2Code": "BF",
+  "nativeName": "Burkina Faso",
+  "population": 20903278,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Ouagadougou",
+  "topLevelDomain": [
+   ".bf"
+  ],
+  "translations": {
+   "es": "Burkina Faso"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bf.png",
+   "svg": "https://flagcdn.com/bf.svg"
+  }
+ },
+ {
+  "name": "Burundi",
+  "alpha2Code": "BI",
+  "nativeName": "Burundi",
+  "population": 11890781,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Gitega",
+  "topLevelDomain": [
+   ".bi"
+  ],
+  "translations": {
+   "es": "Burundi"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bi.png",
+   "svg": "https://flagcdn.com/bi.svg"
+  }
+ },
+ {
+  "name": "Cambodia",
+  "alpha2Code": "KH",
+  "nativeName": "Kâmpŭchéa",
+  "population": 16718971,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": "Phnom Penh",
+  "topLevelDomain": [
+   ".kh"
+  ],
+  "translations": {
+   "es": "Camboya"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kh.png",
+   "svg": "https://flagcdn.com/kh.svg"
+  }
+ },
+ {
+  "name": "Cameroon",
+  "alpha2Code": "CM",
+  "nativeName": "Cameroon",
+  "population": 26545864,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": "Yaoundé",
+  "topLevelDomain": [
+   ".cm"
+  ],
+  "translations": {
+   "es": "Camerún"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cm.png",
+   "svg": "https://flagcdn.com/cm.svg"
+  }
+ },
+ {
+  "name": "Canada",
+  "alpha2Code": "CA",
+  "nativeName": "Canada",
+  "population": 38005238,
+  "region": "Americas",
+  "subregion": "Northern America",
+  "capital": "Ottawa",
+  "topLevelDomain": [
+   ".ca"
+  ],
+  "translations": {
+   "es": "Canadá"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ca.png",
+   "svg": "https://flagcdn.com/ca.svg"
+  }
+ },
+ {
+  "name": "Cabo Verde",
+  "alpha2Code": "CV",
+  "nativeName": "Cabo Verde",
+  "population": 555988,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Praia",
+  "topLevelDomain": [
+   ".cv"
+  ],
+  "translations": {
+   "es": "Cabo Verde"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cv.png",
+   "svg": "https://flagcdn.com/cv.svg"
+  }
+ },
+ {
+  "name": "Cayman Islands",
+  "alpha2Code": "KY",
+  "nativeName": "Cayman Islands",
+  "population": 65720,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "George Town",
+  "topLevelDomain": [
+   ".ky"
+  ],
+  "translations": {
+   "es": "Islas Caimán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ky.png",
+   "svg": "https://flagcdn.com/ky.svg"
+  }
+ },
+ {
+  "name": "Central African Republic",
+  "alpha2Code": "CF",
+  "nativeName": "Ködörösêse tî Bêafrîka",
+  "population": 4829764,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": "Bangui",
+  "topLevelDomain": [
+   ".cf"
+  ],
+  "translations": {
+   "es": "República Centroafricana"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cf.png",
+   "svg": "https://flagcdn.com/cf.svg"
+  }
+ },
+ {
+  "name": "Chad",
+  "alpha2Code": "TD",
+  "nativeName": "Tchad",
+  "population": 16425859,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": "N'Djamena",
+  "topLevelDomain": [
+   ".td"
+  ],
+  "translations": {
+   "es": "Chad"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/td.png",
+   "svg": "https://flagcdn.com/td.svg"
+  }
+ },
+ {
+  "name": "Chile",
+  "alpha2Code": "CL",
+  "nativeName": "Chile",
+  "population": 19116209,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Santiago",
+  "topLevelDomain": [
+   ".cl"
+  ],
+  "translations": {
+   "es": "Chile"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cl.png",
+   "svg": "https://flagcdn.com/cl.svg"
+  }
+ },
+ {
+  "name": "China",
+  "alpha2Code": "CN",
+  "nativeName": "中国",
+  "population": 1402112000,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": "Beijing",
+  "topLevelDomain": [
+   ".cn"
+  ],
+  "translations": {
+   "es": "China"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cn.png",
+   "svg": "https://flagcdn.com/cn.svg"
+  }
+ },
+ {
+  "name": "Christmas Island",
+  "alpha2Code": "CX",
+  "nativeName": "Christmas Island",
+  "population": 2072,
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "capital": "Flying Fish Cove",
+  "topLevelDomain": [
+   ".cx"
+  ],
+  "translations": {
+   "es": "Isla de Navidad"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cx.png",
+   "svg": "https://flagcdn.com/cx.svg"
+  }
+ },
+ {
+  "name": "Cocos (Keeling) Islands",
+  "alpha2Code": "CC",
+  "nativeName": "Cocos (Keeling) Islands",
+  "population": 550,
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "capital": "West Island",
+  "topLevelDomain": [
+   ".cc"
+  ],
+  "translations": {
+   "es": "Islas Cocos o Islas Keeling"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cc.png",
+   "svg": "https://flagcdn.com/cc.svg"
+  }
+ },
+ {
+  "name": "Colombia",
+  "alpha2Code": "CO",
+  "nativeName": "Colombia",
+  "population": 50882884,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Bogotá",
+  "topLevelDomain": [
+   ".co"
+  ],
+  "translations": {
+   "es": "Colombia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/co.png",
+   "svg": "https://flagcdn.com/co.svg"
+  }
+ },
+ {
+  "name": "Comoros",
+  "alpha2Code": "KM",
+  "nativeName": "Komori",
+  "population": 869595,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Moroni",
+  "topLevelDomain": [
+   ".km"
+  ],
+  "translations": {
+   "es": "Comoras"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/km.png",
+   "svg": "https://flagcdn.com/km.svg"
+  }
+ },
+ {
+  "name": "Congo",
+  "alpha2Code": "CG",
+  "nativeName": "République du Congo",
+  "population": 5518092,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": "Brazzaville",
+  "topLevelDomain": [
+   ".cg"
+  ],
+  "translations": {
+   "es": "Congo"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cg.png",
+   "svg": "https://flagcdn.com/cg.svg"
+  }
+ },
+ {
+  "name": "Congo (Democratic Republic of the)",
+  "alpha2Code": "CD",
+  "nativeName": "République démocratique du Congo",
+  "population": 89561404,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": "Kinshasa",
+  "topLevelDomain": [
+   ".cd"
+  ],
+  "translations": {
+   "es": "Congo (Rep. Dem.)"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cd.png",
+   "svg": "https://flagcdn.com/cd.svg"
+  }
+ },
+ {
+  "name": "Cook Islands",
+  "alpha2Code": "CK",
+  "nativeName": "Cook Islands",
+  "population": 18100,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": "Avarua",
+  "topLevelDomain": [
+   ".ck"
+  ],
+  "translations": {
+   "es": "Islas Cook"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ck.png",
+   "svg": "https://flagcdn.com/ck.svg"
+  }
+ },
+ {
+  "name": "Costa Rica",
+  "alpha2Code": "CR",
+  "nativeName": "Costa Rica",
+  "population": 5094114,
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": "San José",
+  "topLevelDomain": [
+   ".cr"
+  ],
+  "translations": {
+   "es": "Costa Rica"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cr.png",
+   "svg": "https://flagcdn.com/cr.svg"
+  }
+ },
+ {
+  "name": "Croatia",
+  "alpha2Code": "HR",
+  "nativeName": "Hrvatska",
+  "population": 4047200,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Zagreb",
+  "topLevelDomain": [
+   ".hr"
+  ],
+  "translations": {
+   "es": "Croacia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/hr.png",
+   "svg": "https://flagcdn.com/hr.svg"
+  }
+ },
+ {
+  "name": "Cuba",
+  "alpha2Code": "CU",
+  "nativeName": "Cuba",
+  "population": 11326616,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Havana",
+  "topLevelDomain": [
+   ".cu"
+  ],
+  "translations": {
+   "es": "Cuba"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cu.png",
+   "svg": "https://flagcdn.com/cu.svg"
+  }
+ },
+ {
+  "name": "Curaçao",
+  "alpha2Code": "CW",
+  "nativeName": "Curaçao",
+  "population": 155014,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Willemstad",
+  "topLevelDomain": [
+   ".cw"
+  ],
+  "translations": {
+   "es": "Curaçao"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cw.png",
+   "svg": "https://flagcdn.com/cw.svg"
+  }
+ },
+ {
+  "name": "Cyprus",
+  "alpha2Code": "CY",
+  "nativeName": "Κύπρος",
+  "population": 1207361,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Nicosia",
+  "topLevelDomain": [
+   ".cy"
+  ],
+  "translations": {
+   "es": "Chipre"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cy.png",
+   "svg": "https://flagcdn.com/cy.svg"
+  }
+ },
+ {
+  "name": "Czech Republic",
+  "alpha2Code": "CZ",
+  "nativeName": "Česká republika",
+  "population": 10698896,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": "Prague",
+  "topLevelDomain": [
+   ".cz"
+  ],
+  "translations": {
+   "es": "República Checa"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cz.png",
+   "svg": "https://flagcdn.com/cz.svg"
+  }
+ },
+ {
+  "name": "Denmark",
+  "alpha2Code": "DK",
+  "nativeName": "Danmark",
+  "population": 5831404,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Copenhagen",
+  "topLevelDomain": [
+   ".dk"
+  ],
+  "translations": {
+   "es": "Dinamarca"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/dk.png",
+   "svg": "https://flagcdn.com/dk.svg"
+  }
+ },
+ {
+  "name": "Djibouti",
+  "alpha2Code": "DJ",
+  "nativeName": "Djibouti",
+  "population": 988002,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Djibouti",
+  "topLevelDomain": [
+   ".dj"
+  ],
+  "translations": {
+   "es": "Yibuti"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/dj.png",
+   "svg": "https://flagcdn.com/dj.svg"
+  }
+ },
+ {
+  "name": "Dominica",
+  "alpha2Code": "DM",
+  "nativeName": "Dominica",
+  "population": 71991,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Roseau",
+  "topLevelDomain": [
+   ".dm"
+  ],
+  "translations": {
+   "es": "Dominica"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/dm.png",
+   "svg": "https://flagcdn.com/dm.svg"
+  }
+ },
+ {
+  "name": "Dominican Republic",
+  "alpha2Code": "DO",
+  "nativeName": "República Dominicana",
+  "population": 10847904,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Santo Domingo",
+  "topLevelDomain": [
+   ".do"
+  ],
+  "translations": {
+   "es": "República Dominicana"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/do.png",
+   "svg": "https://flagcdn.com/do.svg"
+  }
+ },
+ {
+  "name": "Ecuador",
+  "alpha2Code": "EC",
+  "nativeName": "Ecuador",
+  "population": 17643060,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Quito",
+  "topLevelDomain": [
+   ".ec"
+  ],
+  "translations": {
+   "es": "Ecuador"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ec.png",
+   "svg": "https://flagcdn.com/ec.svg"
+  }
+ },
+ {
+  "name": "Egypt",
+  "alpha2Code": "EG",
+  "nativeName": "مصر‎",
+  "population": 102334403,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": "Cairo",
+  "topLevelDomain": [
+   ".eg"
+  ],
+  "translations": {
+   "es": "Egipto"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/eg.png",
+   "svg": "https://flagcdn.com/eg.svg"
+  }
+ },
+ {
+  "name": "El Salvador",
+  "alpha2Code": "SV",
+  "nativeName": "El Salvador",
+  "population": 6486201,
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": "San Salvador",
+  "topLevelDomain": [
+   ".sv"
+  ],
+  "translations": {
+   "es": "El Salvador"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sv.png",
+   "svg": "https://flagcdn.com/sv.svg"
+  }
+ },
+ {
+  "name": "Equatorial Guinea",
+  "alpha2Code": "GQ",
+  "nativeName": "Guinea Ecuatorial",
+  "population": 1402985,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": "Malabo",
+  "topLevelDomain": [
+   ".gq"
+  ],
+  "translations": {
+   "es": "Guinea Ecuatorial"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gq.png",
+   "svg": "https://flagcdn.com/gq.svg"
+  }
+ },
+ {
+  "name": "Eritrea",
+  "alpha2Code": "ER",
+  "nativeName": "ኤርትራ",
+  "population": 5352000,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Asmara",
+  "topLevelDomain": [
+   ".er"
+  ],
+  "translations": {
+   "es": "Eritrea"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/er.png",
+   "svg": "https://flagcdn.com/er.svg"
+  }
+ },
+ {
+  "name": "Estonia",
+  "alpha2Code": "EE",
+  "nativeName": "Eesti",
+  "population": 1331057,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Tallinn",
+  "topLevelDomain": [
+   ".ee"
+  ],
+  "translations": {
+   "es": "Estonia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ee.png",
+   "svg": "https://flagcdn.com/ee.svg"
+  }
+ },
+ {
+  "name": "Ethiopia",
+  "alpha2Code": "ET",
+  "nativeName": "ኢትዮጵያ",
+  "population": 114963583,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Addis Ababa",
+  "topLevelDomain": [
+   ".et"
+  ],
+  "translations": {
+   "es": "Etiopía"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/et.png",
+   "svg": "https://flagcdn.com/et.svg"
+  }
+ },
+ {
+  "name": "Falkland Islands (Malvinas)",
+  "alpha2Code": "FK",
+  "nativeName": "Falkland Islands",
+  "population": 2563,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Stanley",
+  "topLevelDomain": [
+   ".fk"
+  ],
+  "translations": {
+   "es": "Islas Malvinas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/fk.png",
+   "svg": "https://flagcdn.com/fk.svg"
+  }
+ },
+ {
+  "name": "Faroe Islands",
+  "alpha2Code": "FO",
+  "nativeName": "Føroyar",
+  "population": 48865,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Tórshavn",
+  "topLevelDomain": [
+   ".fo"
+  ],
+  "translations": {
+   "es": "Islas Faroe"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/fo.png",
+   "svg": "https://flagcdn.com/fo.svg"
+  }
+ },
+ {
+  "name": "Fiji",
+  "alpha2Code": "FJ",
+  "nativeName": "Fiji",
+  "population": 896444,
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "capital": "Suva",
+  "topLevelDomain": [
+   ".fj"
+  ],
+  "translations": {
+   "es": "Fiyi"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/fj.png",
+   "svg": "https://flagcdn.com/fj.svg"
+  }
+ },
+ {
+  "name": "Finland",
+  "alpha2Code": "FI",
+  "nativeName": "Suomi",
+  "population": 5530719,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Helsinki",
+  "topLevelDomain": [
+   ".fi"
+  ],
+  "translations": {
+   "es": "Finlandia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/fi.png",
+   "svg": "https://flagcdn.com/fi.svg"
+  }
+ },
+ {
+  "name": "France",
+  "alpha2Code": "FR",
+  "nativeName": "France",
+  "population": 67391582,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": "Paris",
+  "topLevelDomain": [
+   ".fr"
+  ],
+  "translations": {
+   "es": "Francia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/fr.png",
+   "svg": "https://flagcdn.com/fr.svg"
+  }
+ },
+ {
+  "name": "French Guiana",
+  "alpha2Code": "GF",
+  "nativeName": "Guyane française",
+  "population": 254541,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Cayenne",
+  "topLevelDomain": [
+   ".gf"
+  ],
+  "translations": {
+   "es": "Guayana Francesa"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gf.png",
+   "svg": "https://flagcdn.com/gf.svg"
+  }
+ },
+ {
+  "name": "French Polynesia",
+  "alpha2Code": "PF",
+  "nativeName": "Polynésie française",
+  "population": 280904,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": "Papeetē",
+  "topLevelDomain": [
+   ".pf"
+  ],
+  "translations": {
+   "es": "Polinesia Francesa"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pf.png",
+   "svg": "https://flagcdn.com/pf.svg"
+  }
+ },
+ {
+  "name": "French Southern Territories",
+  "alpha2Code": "TF",
+  "nativeName": "Territoire des Terres australes et antarctiques françaises",
+  "population": 140,
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "capital": "Port-aux-Français",
+  "topLevelDomain": [
+   ".tf"
+  ],
+  "translations": {
+   "es": "Tierras Australes y Antárticas Francesas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tf.png",
+   "svg": "https://flagcdn.com/tf.svg"
+  }
+ },
+ {
+  "name": "Gabon",
+  "alpha2Code": "GA",
+  "nativeName": "Gabon",
+  "population": 2225728,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": "Libreville",
+  "topLevelDomain": [
+   ".ga"
+  ],
+  "translations": {
+   "es": "Gabón"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ga.png",
+   "svg": "https://flagcdn.com/ga.svg"
+  }
+ },
+ {
+  "name": "Gambia",
+  "alpha2Code": "GM",
+  "nativeName": "Gambia",
+  "population": 2416664,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Banjul",
+  "topLevelDomain": [
+   ".gm"
+  ],
+  "translations": {
+   "es": "Gambia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gm.png",
+   "svg": "https://flagcdn.com/gm.svg"
+  }
+ },
+ {
+  "name": "Georgia",
+  "alpha2Code": "GE",
+  "nativeName": "საქართველო",
+  "population": 3714000,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Tbilisi",
+  "topLevelDomain": [
+   ".ge"
+  ],
+  "translations": {
+   "es": "Georgia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ge.png",
+   "svg": "https://flagcdn.com/ge.svg"
+  }
+ },
+ {
+  "name": "Germany",
+  "alpha2Code": "DE",
+  "nativeName": "Deutschland",
+  "population": 83240525,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": "Berlin",
+  "topLevelDomain": [
+   ".de"
+  ],
+  "translations": {
+   "es": "Alemania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/de.png",
+   "svg": "https://flagcdn.com/de.svg"
+  }
+ },
+ {
+  "name": "Ghana",
+  "alpha2Code": "GH",
+  "nativeName": "Ghana",
+  "population": 31072945,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Accra",
+  "topLevelDomain": [
+   ".gh"
+  ],
+  "translations": {
+   "es": "Ghana"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gh.png",
+   "svg": "https://flagcdn.com/gh.svg"
+  }
+ },
+ {
+  "name": "Gibraltar",
+  "alpha2Code": "GI",
+  "nativeName": "Gibraltar",
+  "population": 33691,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Gibraltar",
+  "topLevelDomain": [
+   ".gi"
+  ],
+  "translations": {
+   "es": "Gibraltar"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gi.png",
+   "svg": "https://flagcdn.com/gi.svg"
+  }
+ },
+ {
+  "name": "Greece",
+  "alpha2Code": "GR",
+  "nativeName": "Ελλάδα",
+  "population": 10715549,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Athens",
+  "topLevelDomain": [
+   ".gr"
+  ],
+  "translations": {
+   "es": "Grecia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gr.png",
+   "svg": "https://flagcdn.com/gr.svg"
+  }
+ },
+ {
+  "name": "Greenland",
+  "alpha2Code": "GL",
+  "nativeName": "Kalaallit Nunaat",
+  "population": 56367,
+  "region": "Americas",
+  "subregion": "Northern America",
+  "capital": "Nuuk",
+  "topLevelDomain": [
+   ".gl"
+  ],
+  "translations": {
+   "es": "Groenlandia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gl.png",
+   "svg": "https://flagcdn.com/gl.svg"
+  }
+ },
+ {
+  "name": "Grenada",
+  "alpha2Code": "GD",
+  "nativeName": "Grenada",
+  "population": 112519,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "St. George's",
+  "topLevelDomain": [
+   ".gd"
+  ],
+  "translations": {
+   "es": "Grenada"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gd.png",
+   "svg": "https://flagcdn.com/gd.svg"
+  }
+ },
+ {
+  "name": "Guadeloupe",
+  "alpha2Code": "GP",
+  "nativeName": "Guadeloupe",
+  "population": 400132,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Basse-Terre",
+  "topLevelDomain": [
+   ".gp"
+  ],
+  "translations": {
+   "es": "Guadalupe"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gp.png",
+   "svg": "https://flagcdn.com/gp.svg"
+  }
+ },
+ {
+  "name": "Guam",
+  "alpha2Code": "GU",
+  "nativeName": "Guam",
+  "population": 168783,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "capital": "Hagåtña",
+  "topLevelDomain": [
+   ".gu"
+  ],
+  "translations": {
+   "es": "Guam"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gu.png",
+   "svg": "https://flagcdn.com/gu.svg"
+  }
+ },
+ {
+  "name": "Guatemala",
+  "alpha2Code": "GT",
+  "nativeName": "Guatemala",
+  "population": 16858333,
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": "Guatemala City",
+  "topLevelDomain": [
+   ".gt"
+  ],
+  "translations": {
+   "es": "Guatemala"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gt.png",
+   "svg": "https://flagcdn.com/gt.svg"
+  }
+ },
+ {
+  "name": "Guernsey",
+  "alpha2Code": "GG",
+  "nativeName": "Guernsey",
+  "population": 62999,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "St. Peter Port",
+  "topLevelDomain": [
+   ".gg"
+  ],
+  "translations": {
+   "es": "Guernsey"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gg.png",
+   "svg": "https://flagcdn.com/gg.svg"
+  }
+ },
+ {
+  "name": "Guinea",
+  "alpha2Code": "GN",
+  "nativeName": "Guinée",
+  "population": 13132792,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Conakry",
+  "topLevelDomain": [
+   ".gn"
+  ],
+  "translations": {
+   "es": "Guinea"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gn.png",
+   "svg": "https://flagcdn.com/gn.svg"
+  }
+ },
+ {
+  "name": "Guinea-Bissau",
+  "alpha2Code": "GW",
+  "nativeName": "Guiné-Bissau",
+  "population": 1967998,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Bissau",
+  "topLevelDomain": [
+   ".gw"
+  ],
+  "translations": {
+   "es": "Guinea-Bisáu"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gw.png",
+   "svg": "https://flagcdn.com/gw.svg"
+  }
+ },
+ {
+  "name": "Guyana",
+  "alpha2Code": "GY",
+  "nativeName": "Guyana",
+  "population": 786559,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Georgetown",
+  "topLevelDomain": [
+   ".gy"
+  ],
+  "translations": {
+   "es": "Guyana"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gy.png",
+   "svg": "https://flagcdn.com/gy.svg"
+  }
+ },
+ {
+  "name": "Haiti",
+  "alpha2Code": "HT",
+  "nativeName": "Haïti",
+  "population": 11402533,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Port-au-Prince",
+  "topLevelDomain": [
+   ".ht"
+  ],
+  "translations": {
+   "es": "Haiti"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ht.png",
+   "svg": "https://flagcdn.com/ht.svg"
+  }
+ },
+ {
+  "name": "Heard Island and McDonald Islands",
+  "alpha2Code": "HM",
+  "nativeName": "Heard Island and McDonald Islands",
+  "population": 0,
+  "region": "Polar",
+  "subregion": "",
+  "capital": "",
+  "topLevelDomain": [
+   ".hm",
+   ".aq"
+  ],
+  "translations": {
+   "es": "Islas Heard y McDonald"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/hm.png",
+   "svg": "https://flagcdn.com/hm.svg"
+  }
+ },
+ {
+  "name": "Vatican City",
+  "alpha2Code": "VA",
+  "nativeName": "Città del Vaticano",
+  "population": 451,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Vatican City",
+  "topLevelDomain": [
+   ".va"
+  ],
+  "translations": {
+   "es": "Santa Sede"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/va.png",
+   "svg": "https://flagcdn.com/va.svg"
+  }
+ },
+ {
+  "name": "Honduras",
+  "alpha2Code": "HN",
+  "nativeName": "Honduras",
+  "population": 9904608,
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": "Tegucigalpa",
+  "topLevelDomain": [
+   ".hn"
+  ],
+  "translations": {
+   "es": "Honduras"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/hn.png",
+   "svg": "https://flagcdn.com/hn.svg"
+  }
+ },
+ {
+  "name": "Hong Kong",
+  "alpha2Code": "HK",
+  "nativeName": "香港",
+  "population": 7481800,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": "City of Victoria",
+  "topLevelDomain": [
+   ".hk"
+  ],
+  "translations": {
+   "es": "Hong Kong"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/hk.png",
+   "svg": "https://flagcdn.com/hk.svg"
+  }
+ },
+ {
+  "name": "Hungary",
+  "alpha2Code": "HU",
+  "nativeName": "Magyarország",
+  "population": 9749763,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": "Budapest",
+  "topLevelDomain": [
+   ".hu"
+  ],
+  "translations": {
+   "es": "Hungría"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/hu.png",
+   "svg": "https://flagcdn.com/hu.svg"
+  }
+ },
+ {
+  "name": "Iceland",
+  "alpha2Code": "IS",
+  "nativeName": "Ísland",
+  "population": 366425,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Reykjavík",
+  "topLevelDomain": [
+   ".is"
+  ],
+  "translations": {
+   "es": "Islandia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/is.png",
+   "svg": "https://flagcdn.com/is.svg"
+  }
+ },
+ {
+  "name": "India",
+  "alpha2Code": "IN",
+  "nativeName": "भारत",
+  "population": 1380004385,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": "New Delhi",
+  "topLevelDomain": [
+   ".in"
+  ],
+  "translations": {
+   "es": "India"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/in.png",
+   "svg": "https://flagcdn.com/in.svg"
+  }
+ },
+ {
+  "name": "Indonesia",
+  "alpha2Code": "ID",
+  "nativeName": "Indonesia",
+  "population": 273523621,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": "Jakarta",
+  "topLevelDomain": [
+   ".id"
+  ],
+  "translations": {
+   "es": "Indonesia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/id.png",
+   "svg": "https://flagcdn.com/id.svg"
+  }
+ },
+ {
+  "name": "Côte d'Ivoire",
+  "alpha2Code": "CI",
+  "nativeName": "Côte d'Ivoire",
+  "population": 26378275,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Yamoussoukro",
+  "topLevelDomain": [
+   ".ci"
+  ],
+  "translations": {
+   "es": "Costa de Marfil"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ci.png",
+   "svg": "https://flagcdn.com/ci.svg"
+  }
+ },
+ {
+  "name": "Iran (Islamic Republic of)",
+  "alpha2Code": "IR",
+  "nativeName": "ایران",
+  "population": 83992953,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": "Tehran",
+  "topLevelDomain": [
+   ".ir"
+  ],
+  "translations": {
+   "es": "Iran"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ir.png",
+   "svg": "https://flagcdn.com/ir.svg"
+  }
+ },
+ {
+  "name": "Iraq",
+  "alpha2Code": "IQ",
+  "nativeName": "العراق",
+  "population": 40222503,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Baghdad",
+  "topLevelDomain": [
+   ".iq"
+  ],
+  "translations": {
+   "es": "Irak"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/iq.png",
+   "svg": "https://flagcdn.com/iq.svg"
+  }
+ },
+ {
+  "name": "Ireland",
+  "alpha2Code": "IE",
+  "nativeName": "Éire",
+  "population": 4994724,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Dublin",
+  "topLevelDomain": [
+   ".ie"
+  ],
+  "translations": {
+   "es": "Irlanda"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ie.png",
+   "svg": "https://flagcdn.com/ie.svg"
+  }
+ },
+ {
+  "name": "Isle of Man",
+  "alpha2Code": "IM",
+  "nativeName": "Isle of Man",
+  "population": 85032,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Douglas",
+  "topLevelDomain": [
+   ".im"
+  ],
+  "translations": {
+   "es": "Isla de Man"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/im.png",
+   "svg": "https://flagcdn.com/im.svg"
+  }
+ },
+ {
+  "name": "Israel",
+  "alpha2Code": "IL",
+  "nativeName": "יִשְׂרָאֵל",
+  "population": 9216900,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Jerusalem",
+  "topLevelDomain": [
+   ".il"
+  ],
+  "translations": {
+   "es": "Israel"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/il.png",
+   "svg": "https://flagcdn.com/il.svg"
+  }
+ },
+ {
+  "name": "Italy",
+  "alpha2Code": "IT",
+  "nativeName": "Italia",
+  "population": 59554023,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Rome",
+  "topLevelDomain": [
+   ".it"
+  ],
+  "translations": {
+   "es": "Italia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/it.png",
+   "svg": "https://flagcdn.com/it.svg"
+  }
+ },
+ {
+  "name": "Jamaica",
+  "alpha2Code": "JM",
+  "nativeName": "Jamaica",
+  "population": 2961161,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Kingston",
+  "topLevelDomain": [
+   ".jm"
+  ],
+  "translations": {
+   "es": "Jamaica"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/jm.png",
+   "svg": "https://flagcdn.com/jm.svg"
+  }
+ },
+ {
+  "name": "Japan",
+  "alpha2Code": "JP",
+  "nativeName": "日本",
+  "population": 125836021,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": "Tokyo",
+  "topLevelDomain": [
+   ".jp"
+  ],
+  "translations": {
+   "es": "Japón"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/jp.png",
+   "svg": "https://flagcdn.com/jp.svg"
+  }
+ },
+ {
+  "name": "Jersey",
+  "alpha2Code": "JE",
+  "nativeName": "Jersey",
+  "population": 100800,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Saint Helier",
+  "topLevelDomain": [
+   ".je"
+  ],
+  "translations": {
+   "es": "Jersey"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/je.png",
+   "svg": "https://flagcdn.com/je.svg"
+  }
+ },
+ {
+  "name": "Jordan",
+  "alpha2Code": "JO",
+  "nativeName": "الأردن",
+  "population": 10203140,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Amman",
+  "topLevelDomain": [
+   ".jo"
+  ],
+  "translations": {
+   "es": "Jordania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/jo.png",
+   "svg": "https://flagcdn.com/jo.svg"
+  }
+ },
+ {
+  "name": "Kazakhstan",
+  "alpha2Code": "KZ",
+  "nativeName": "Қазақстан",
+  "population": 18754440,
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "capital": "Nur-Sultan",
+  "topLevelDomain": [
+   ".kz",
+   ".қаз"
+  ],
+  "translations": {
+   "es": "Kazajistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kz.png",
+   "svg": "https://flagcdn.com/kz.svg"
+  }
+ },
+ {
+  "name": "Kenya",
+  "alpha2Code": "KE",
+  "nativeName": "Kenya",
+  "population": 53771300,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Nairobi",
+  "topLevelDomain": [
+   ".ke"
+  ],
+  "translations": {
+   "es": "Kenia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ke.png",
+   "svg": "https://flagcdn.com/ke.svg"
+  }
+ },
+ {
+  "name": "Kiribati",
+  "alpha2Code": "KI",
+  "nativeName": "Kiribati",
+  "population": 119446,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "capital": "South Tarawa",
+  "topLevelDomain": [
+   ".ki"
+  ],
+  "translations": {
+   "es": "Kiribati"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ki.png",
+   "svg": "https://flagcdn.com/ki.svg"
+  }
+ },
+ {
+  "name": "Kuwait",
+  "alpha2Code": "KW",
+  "nativeName": "الكويت",
+  "population": 4270563,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Kuwait City",
+  "topLevelDomain": [
+   ".kw"
+  ],
+  "translations": {
+   "es": "Kuwait"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kw.png",
+   "svg": "https://flagcdn.com/kw.svg"
+  }
+ },
+ {
+  "name": "Kyrgyzstan",
+  "alpha2Code": "KG",
+  "nativeName": "Кыргызстан",
+  "population": 6591600,
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "capital": "Bishkek",
+  "topLevelDomain": [
+   ".kg"
+  ],
+  "translations": {
+   "es": "Kirguizistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kg.png",
+   "svg": "https://flagcdn.com/kg.svg"
+  }
+ },
+ {
+  "name": "Lao People's Democratic Republic",
+  "alpha2Code": "LA",
+  "nativeName": "ສປປລາວ",
+  "population": 7275556,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": "Vientiane",
+  "topLevelDomain": [
+   ".la"
+  ],
+  "translations": {
+   "es": "Laos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/la.png",
+   "svg": "https://flagcdn.com/la.svg"
+  }
+ },
+ {
+  "name": "Latvia",
+  "alpha2Code": "LV",
+  "nativeName": "Latvija",
+  "population": 1901548,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Riga",
+  "topLevelDomain": [
+   ".lv"
+  ],
+  "translations": {
+   "es": "Letonia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lv.png",
+   "svg": "https://flagcdn.com/lv.svg"
+  }
+ },
+ {
+  "name": "Lebanon",
+  "alpha2Code": "LB",
+  "nativeName": "لبنان",
+  "population": 6825442,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Beirut",
+  "topLevelDomain": [
+   ".lb"
+  ],
+  "translations": {
+   "es": "Líbano"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lb.png",
+   "svg": "https://flagcdn.com/lb.svg"
+  }
+ },
+ {
+  "name": "Lesotho",
+  "alpha2Code": "LS",
+  "nativeName": "Lesotho",
+  "population": 2142252,
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "capital": "Maseru",
+  "topLevelDomain": [
+   ".ls"
+  ],
+  "translations": {
+   "es": "Lesotho"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ls.png",
+   "svg": "https://flagcdn.com/ls.svg"
+  }
+ },
+ {
+  "name": "Liberia",
+  "alpha2Code": "LR",
+  "nativeName": "Liberia",
+  "population": 5057677,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Monrovia",
+  "topLevelDomain": [
+   ".lr"
+  ],
+  "translations": {
+   "es": "Liberia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lr.png",
+   "svg": "https://flagcdn.com/lr.svg"
+  }
+ },
+ {
+  "name": "Libya",
+  "alpha2Code": "LY",
+  "nativeName": "‏ليبيا",
+  "population": 6871287,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": "Tripoli",
+  "topLevelDomain": [
+   ".ly"
+  ],
+  "translations": {
+   "es": "Libia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ly.png",
+   "svg": "https://flagcdn.com/ly.svg"
+  }
+ },
+ {
+  "name": "Liechtenstein",
+  "alpha2Code": "LI",
+  "nativeName": "Liechtenstein",
+  "population": 38137,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": "Vaduz",
+  "topLevelDomain": [
+   ".li"
+  ],
+  "translations": {
+   "es": "Liechtenstein"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/li.png",
+   "svg": "https://flagcdn.com/li.svg"
+  }
+ },
+ {
+  "name": "Lithuania",
+  "alpha2Code": "LT",
+  "nativeName": "Lietuva",
+  "population": 2794700,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Vilnius",
+  "topLevelDomain": [
+   ".lt"
+  ],
+  "translations": {
+   "es": "Lituania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lt.png",
+   "svg": "https://flagcdn.com/lt.svg"
+  }
+ },
+ {
+  "name": "Luxembourg",
+  "alpha2Code": "LU",
+  "nativeName": "Lëtzebuerg",
+  "population": 632275,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": "Luxembourg",
+  "topLevelDomain": [
+   ".lu"
+  ],
+  "translations": {
+   "es": "Luxemburgo"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lu.png",
+   "svg": "https://flagcdn.com/lu.svg"
+  }
+ },
+ {
+  "name": "Macao",
+  "alpha2Code": "MO",
+  "nativeName": "澳門",
+  "population": 649342,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": "",
+  "topLevelDomain": [
+   ".mo"
+  ],
+  "translations": {
+   "es": "Macao"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mo.png",
+   "svg": "https://flagcdn.com/mo.svg"
+  }
+ },
+ {
+  "name": "North Macedonia",
+  "alpha2Code": "MK",
+  "nativeName": "северна Македонија",
+  "population": 2083380,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Skopje",
+  "topLevelDomain": [
+   ".mk"
+  ],
+  "translations": {
+   "es": "Macedonia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mk.png",
+   "svg": "https://flagcdn.com/mk.svg"
+  }
+ },
+ {
+  "name": "Madagascar",
+  "alpha2Code": "MG",
+  "nativeName": "Madagasikara",
+  "population": 27691019,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Antananarivo",
+  "topLevelDomain": [
+   ".mg"
+  ],
+  "translations": {
+   "es": "Madagascar"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mg.png",
+   "svg": "https://flagcdn.com/mg.svg"
+  }
+ },
+ {
+  "name": "Malawi",
+  "alpha2Code": "MW",
+  "nativeName": "Malawi",
+  "population": 19129955,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Lilongwe",
+  "topLevelDomain": [
+   ".mw"
+  ],
+  "translations": {
+   "es": "Malawi"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mw.png",
+   "svg": "https://flagcdn.com/mw.svg"
+  }
+ },
+ {
+  "name": "Malaysia",
+  "alpha2Code": "MY",
+  "nativeName": "Malaysia",
+  "population": 32365998,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": "Kuala Lumpur",
+  "topLevelDomain": [
+   ".my"
+  ],
+  "translations": {
+   "es": "Malasia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/my.png",
+   "svg": "https://flagcdn.com/my.svg"
+  }
+ },
+ {
+  "name": "Maldives",
+  "alpha2Code": "MV",
+  "nativeName": "Maldives",
+  "population": 540542,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": "Malé",
+  "topLevelDomain": [
+   ".mv"
+  ],
+  "translations": {
+   "es": "Maldivas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mv.png",
+   "svg": "https://flagcdn.com/mv.svg"
+  }
+ },
+ {
+  "name": "Mali",
+  "alpha2Code": "ML",
+  "nativeName": "Mali",
+  "population": 20250834,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Bamako",
+  "topLevelDomain": [
+   ".ml"
+  ],
+  "translations": {
+   "es": "Mali"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ml.png",
+   "svg": "https://flagcdn.com/ml.svg"
+  }
+ },
+ {
+  "name": "Malta",
+  "alpha2Code": "MT",
+  "nativeName": "Malta",
+  "population": 525285,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Valletta",
+  "topLevelDomain": [
+   ".mt"
+  ],
+  "translations": {
+   "es": "Malta"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mt.png",
+   "svg": "https://flagcdn.com/mt.svg"
+  }
+ },
+ {
+  "name": "Marshall Islands",
+  "alpha2Code": "MH",
+  "nativeName": "M̧ajeļ",
+  "population": 59194,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "capital": "Majuro",
+  "topLevelDomain": [
+   ".mh"
+  ],
+  "translations": {
+   "es": "Islas Marshall"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mh.png",
+   "svg": "https://flagcdn.com/mh.svg"
+  }
+ },
+ {
+  "name": "Martinique",
+  "alpha2Code": "MQ",
+  "nativeName": "Martinique",
+  "population": 378243,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Fort-de-France",
+  "topLevelDomain": [
+   ".mq"
+  ],
+  "translations": {
+   "es": "Martinica"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mq.png",
+   "svg": "https://flagcdn.com/mq.svg"
+  }
+ },
+ {
+  "name": "Mauritania",
+  "alpha2Code": "MR",
+  "nativeName": "موريتانيا",
+  "population": 4649660,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Nouakchott",
+  "topLevelDomain": [
+   ".mr"
+  ],
+  "translations": {
+   "es": "Mauritania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mr.png",
+   "svg": "https://flagcdn.com/mr.svg"
+  }
+ },
+ {
+  "name": "Mauritius",
+  "alpha2Code": "MU",
+  "nativeName": "Maurice",
+  "population": 1265740,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Port Louis",
+  "topLevelDomain": [
+   ".mu"
+  ],
+  "translations": {
+   "es": "Mauricio"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mu.png",
+   "svg": "https://flagcdn.com/mu.svg"
+  }
+ },
+ {
+  "name": "Mayotte",
+  "alpha2Code": "YT",
+  "nativeName": "Mayotte",
+  "population": 226915,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Mamoudzou",
+  "topLevelDomain": [
+   ".yt"
+  ],
+  "translations": {
+   "es": "Mayotte"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/yt.png",
+   "svg": "https://flagcdn.com/yt.svg"
+  }
+ },
+ {
+  "name": "Mexico",
+  "alpha2Code": "MX",
+  "nativeName": "México",
+  "population": 128932753,
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": "Mexico City",
+  "topLevelDomain": [
+   ".mx"
+  ],
+  "translations": {
+   "es": "México"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mx.png",
+   "svg": "https://flagcdn.com/mx.svg"
+  }
+ },
+ {
+  "name": "Micronesia (Federated States of)",
+  "alpha2Code": "FM",
+  "nativeName": "Micronesia",
+  "population": 115021,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "capital": "Palikir",
+  "topLevelDomain": [
+   ".fm"
+  ],
+  "translations": {
+   "es": "Micronesia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/fm.png",
+   "svg": "https://flagcdn.com/fm.svg"
+  }
+ },
+ {
+  "name": "Moldova (Republic of)",
+  "alpha2Code": "MD",
+  "nativeName": "Moldova",
+  "population": 2617820,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": "Chișinău",
+  "topLevelDomain": [
+   ".md"
+  ],
+  "translations": {
+   "es": "Moldavia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/md.png",
+   "svg": "https://flagcdn.com/md.svg"
+  }
+ },
+ {
+  "name": "Monaco",
+  "alpha2Code": "MC",
+  "nativeName": "Monaco",
+  "population": 39244,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": "Monaco",
+  "topLevelDomain": [
+   ".mc"
+  ],
+  "translations": {
+   "es": "Mónaco"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mc.png",
+   "svg": "https://flagcdn.com/mc.svg"
+  }
+ },
+ {
+  "name": "Mongolia",
+  "alpha2Code": "MN",
+  "nativeName": "Монгол улс",
+  "population": 3278292,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": "Ulan Bator",
+  "topLevelDomain": [
+   ".mn"
+  ],
+  "translations": {
+   "es": "Mongolia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mn.png",
+   "svg": "https://flagcdn.com/mn.svg"
+  }
+ },
+ {
+  "name": "Montenegro",
+  "alpha2Code": "ME",
+  "nativeName": "Црна Гора",
+  "population": 621718,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Podgorica",
+  "topLevelDomain": [
+   ".me"
+  ],
+  "translations": {
+   "es": "Montenegro"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/me.png",
+   "svg": "https://flagcdn.com/me.svg"
+  }
+ },
+ {
+  "name": "Montserrat",
+  "alpha2Code": "MS",
+  "nativeName": "Montserrat",
+  "population": 4922,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Plymouth",
+  "topLevelDomain": [
+   ".ms"
+  ],
+  "translations": {
+   "es": "Montserrat"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ms.png",
+   "svg": "https://flagcdn.com/ms.svg"
+  }
+ },
+ {
+  "name": "Morocco",
+  "alpha2Code": "MA",
+  "nativeName": "المغرب",
+  "population": 36910558,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": "Rabat",
+  "topLevelDomain": [
+   ".ma"
+  ],
+  "translations": {
+   "es": "Marruecos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ma.png",
+   "svg": "https://flagcdn.com/ma.svg"
+  }
+ },
+ {
+  "name": "Mozambique",
+  "alpha2Code": "MZ",
+  "nativeName": "Moçambique",
+  "population": 31255435,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Maputo",
+  "topLevelDomain": [
+   ".mz"
+  ],
+  "translations": {
+   "es": "Mozambique"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mz.png",
+   "svg": "https://flagcdn.com/mz.svg"
+  }
+ },
+ {
+  "name": "Myanmar",
+  "alpha2Code": "MM",
+  "nativeName": "Myanma",
+  "population": 54409794,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": "Naypyidaw",
+  "topLevelDomain": [
+   ".mm"
+  ],
+  "translations": {
+   "es": "Myanmar"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mm.png",
+   "svg": "https://flagcdn.com/mm.svg"
+  }
+ },
+ {
+  "name": "Namibia",
+  "alpha2Code": "NA",
+  "nativeName": "Namibia",
+  "population": 2540916,
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "capital": "Windhoek",
+  "topLevelDomain": [
+   ".na"
+  ],
+  "translations": {
+   "es": "Namibia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/na.png",
+   "svg": "https://flagcdn.com/na.svg"
+  }
+ },
+ {
+  "name": "Nauru",
+  "alpha2Code": "NR",
+  "nativeName": "Nauru",
+  "population": 10834,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "capital": "Yaren",
+  "topLevelDomain": [
+   ".nr"
+  ],
+  "translations": {
+   "es": "Nauru"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/nr.png",
+   "svg": "https://flagcdn.com/nr.svg"
+  }
+ },
+ {
+  "name": "Nepal",
+  "alpha2Code": "NP",
+  "nativeName": "नेपाल",
+  "population": 29136808,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": "Kathmandu",
+  "topLevelDomain": [
+   ".np"
+  ],
+  "translations": {
+   "es": "Nepal"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/np.png",
+   "svg": "https://flagcdn.com/np.svg"
+  }
+ },
+ {
+  "name": "Netherlands",
+  "alpha2Code": "NL",
+  "nativeName": "Nederland",
+  "population": 17441139,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": "Amsterdam",
+  "topLevelDomain": [
+   ".nl"
+  ],
+  "translations": {
+   "es": "Países Bajos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/nl.png",
+   "svg": "https://flagcdn.com/nl.svg"
+  }
+ },
+ {
+  "name": "New Caledonia",
+  "alpha2Code": "NC",
+  "nativeName": "Nouvelle-Calédonie",
+  "population": 271960,
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "capital": "Nouméa",
+  "topLevelDomain": [
+   ".nc"
+  ],
+  "translations": {
+   "es": "Nueva Caledonia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/nc.png",
+   "svg": "https://flagcdn.com/nc.svg"
+  }
+ },
+ {
+  "name": "New Zealand",
+  "alpha2Code": "NZ",
+  "nativeName": "New Zealand",
+  "population": 5084300,
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "capital": "Wellington",
+  "topLevelDomain": [
+   ".nz"
+  ],
+  "translations": {
+   "es": "Nueva Zelanda"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/nz.png",
+   "svg": "https://flagcdn.com/nz.svg"
+  }
+ },
+ {
+  "name": "Nicaragua",
+  "alpha2Code": "NI",
+  "nativeName": "Nicaragua",
+  "population": 6624554,
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": "Managua",
+  "topLevelDomain": [
+   ".ni"
+  ],
+  "translations": {
+   "es": "Nicaragua"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ni.png",
+   "svg": "https://flagcdn.com/ni.svg"
+  }
+ },
+ {
+  "name": "Niger",
+  "alpha2Code": "NE",
+  "nativeName": "Niger",
+  "population": 24206636,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Niamey",
+  "topLevelDomain": [
+   ".ne"
+  ],
+  "translations": {
+   "es": "Níger"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ne.png",
+   "svg": "https://flagcdn.com/ne.svg"
+  }
+ },
+ {
+  "name": "Nigeria",
+  "alpha2Code": "NG",
+  "nativeName": "Nigeria",
+  "population": 206139587,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Abuja",
+  "topLevelDomain": [
+   ".ng"
+  ],
+  "translations": {
+   "es": "Nigeria"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ng.png",
+   "svg": "https://flagcdn.com/ng.svg"
+  }
+ },
+ {
+  "name": "Niue",
+  "alpha2Code": "NU",
+  "nativeName": "Niuē",
+  "population": 1470,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": "Alofi",
+  "topLevelDomain": [
+   ".nu"
+  ],
+  "translations": {
+   "es": "Niue"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/nu.png",
+   "svg": "https://flagcdn.com/nu.svg"
+  }
+ },
+ {
+  "name": "Norfolk Island",
+  "alpha2Code": "NF",
+  "nativeName": "Norfolk Island",
+  "population": 2302,
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "capital": "Kingston",
+  "topLevelDomain": [
+   ".nf"
+  ],
+  "translations": {
+   "es": "Isla de Norfolk"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/nf.png",
+   "svg": "https://flagcdn.com/nf.svg"
+  }
+ },
+ {
+  "name": "Korea (Democratic People's Republic of)",
+  "alpha2Code": "KP",
+  "nativeName": "북한",
+  "population": 25778815,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": "Pyongyang",
+  "topLevelDomain": [
+   ".kp"
+  ],
+  "translations": {
+   "es": "Corea del Norte"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kp.png",
+   "svg": "https://flagcdn.com/kp.svg"
+  }
+ },
+ {
+  "name": "Northern Mariana Islands",
+  "alpha2Code": "MP",
+  "nativeName": "Northern Mariana Islands",
+  "population": 57557,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "capital": "Saipan",
+  "topLevelDomain": [
+   ".mp"
+  ],
+  "translations": {
+   "es": "Islas Marianas del Norte"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mp.png",
+   "svg": "https://flagcdn.com/mp.svg"
+  }
+ },
+ {
+  "name": "Norway",
+  "alpha2Code": "NO",
+  "nativeName": "Norge",
+  "population": 5379475,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Oslo",
+  "topLevelDomain": [
+   ".no"
+  ],
+  "translations": {
+   "es": "Noruega"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/no.png",
+   "svg": "https://flagcdn.com/no.svg"
+  }
+ },
+ {
+  "name": "Oman",
+  "alpha2Code": "OM",
+  "nativeName": "عمان",
+  "population": 5106622,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Muscat",
+  "topLevelDomain": [
+   ".om"
+  ],
+  "translations": {
+   "es": "Omán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/om.png",
+   "svg": "https://flagcdn.com/om.svg"
+  }
+ },
+ {
+  "name": "Pakistan",
+  "alpha2Code": "PK",
+  "nativeName": "Pakistan",
+  "population": 220892331,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": "Islamabad",
+  "topLevelDomain": [
+   ".pk"
+  ],
+  "translations": {
+   "es": "Pakistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pk.png",
+   "svg": "https://flagcdn.com/pk.svg"
+  }
+ },
+ {
+  "name": "Palau",
+  "alpha2Code": "PW",
+  "nativeName": "Palau",
+  "population": 18092,
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "capital": "Ngerulmud",
+  "topLevelDomain": [
+   ".pw"
+  ],
+  "translations": {
+   "es": "Palau"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pw.png",
+   "svg": "https://flagcdn.com/pw.svg"
+  }
+ },
+ {
+  "name": "Palestine, State of",
+  "alpha2Code": "PS",
+  "nativeName": "فلسطين",
+  "population": 4803269,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Ramallah",
+  "topLevelDomain": [
+   ".ps"
+  ],
+  "translations": {
+   "es": "Palestina"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ps.png",
+   "svg": "https://flagcdn.com/ps.svg"
+  }
+ },
+ {
+  "name": "Panama",
+  "alpha2Code": "PA",
+  "nativeName": "Panamá",
+  "population": 4314768,
+  "region": "Americas",
+  "subregion": "Central America",
+  "capital": "Panama City",
+  "topLevelDomain": [
+   ".pa"
+  ],
+  "translations": {
+   "es": "Panamá"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pa.png",
+   "svg": "https://flagcdn.com/pa.svg"
+  }
+ },
+ {
+  "name": "Papua New Guinea",
+  "alpha2Code": "PG",
+  "nativeName": "Papua Niugini",
+  "population": 8947027,
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "capital": "Port Moresby",
+  "topLevelDomain": [
+   ".pg"
+  ],
+  "translations": {
+   "es": "Papúa Nueva Guinea"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pg.png",
+   "svg": "https://flagcdn.com/pg.svg"
+  }
+ },
+ {
+  "name": "Paraguay",
+  "alpha2Code": "PY",
+  "nativeName": "Paraguay",
+  "population": 7132530,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Asunción",
+  "topLevelDomain": [
+   ".py"
+  ],
+  "translations": {
+   "es": "Paraguay"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/py.png",
+   "svg": "https://flagcdn.com/py.svg"
+  }
+ },
+ {
+  "name": "Peru",
+  "alpha2Code": "PE",
+  "nativeName": "Perú",
+  "population": 32971846,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Lima",
+  "topLevelDomain": [
+   ".pe"
+  ],
+  "translations": {
+   "es": "Perú"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pe.png",
+   "svg": "https://flagcdn.com/pe.svg"
+  }
+ },
+ {
+  "name": "Philippines",
+  "alpha2Code": "PH",
+  "nativeName": "Pilipinas",
+  "population": 109581085,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": "Manila",
+  "topLevelDomain": [
+   ".ph"
+  ],
+  "translations": {
+   "es": "Filipinas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ph.png",
+   "svg": "https://flagcdn.com/ph.svg"
+  }
+ },
+ {
+  "name": "Pitcairn",
+  "alpha2Code": "PN",
+  "nativeName": "Pitcairn Islands",
+  "population": 56,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": "Adamstown",
+  "topLevelDomain": [
+   ".pn"
+  ],
+  "translations": {
+   "es": "Islas Pitcairn"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pn.png",
+   "svg": "https://flagcdn.com/pn.svg"
+  }
+ },
+ {
+  "name": "Poland",
+  "alpha2Code": "PL",
+  "nativeName": "Polska",
+  "population": 37950802,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": "Warsaw",
+  "topLevelDomain": [
+   ".pl"
+  ],
+  "translations": {
+   "es": "Polonia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pl.png",
+   "svg": "https://flagcdn.com/pl.svg"
+  }
+ },
+ {
+  "name": "Portugal",
+  "alpha2Code": "PT",
+  "nativeName": "Portugal",
+  "population": 10305564,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Lisbon",
+  "topLevelDomain": [
+   ".pt"
+  ],
+  "translations": {
+   "es": "Portugal"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pt.png",
+   "svg": "https://flagcdn.com/pt.svg"
+  }
+ },
+ {
+  "name": "Puerto Rico",
+  "alpha2Code": "PR",
+  "nativeName": "Puerto Rico",
+  "population": 3194034,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "San Juan",
+  "topLevelDomain": [
+   ".pr"
+  ],
+  "translations": {
+   "es": "Puerto Rico"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pr.png",
+   "svg": "https://flagcdn.com/pr.svg"
+  }
+ },
+ {
+  "name": "Qatar",
+  "alpha2Code": "QA",
+  "nativeName": "قطر",
+  "population": 2881060,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Doha",
+  "topLevelDomain": [
+   ".qa"
+  ],
+  "translations": {
+   "es": "Catar"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/qa.png",
+   "svg": "https://flagcdn.com/qa.svg"
+  }
+ },
+ {
+  "name": "Republic of Kosovo",
+  "alpha2Code": "XK",
+  "nativeName": "Republika e Kosovës",
+  "population": 1775378,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": "Pristina",
+  "topLevelDomain": [
+   ""
+  ],
+  "translations": {
+   "es": "Kosovo"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/xk.png",
+   "svg": "https://flagcdn.com/xk.svg"
+  }
+ },
+ {
+  "name": "Réunion",
+  "alpha2Code": "RE",
+  "nativeName": "La Réunion",
+  "population": 840974,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Saint-Denis",
+  "topLevelDomain": [
+   ".re"
+  ],
+  "translations": {
+   "es": "Reunión"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/re.png",
+   "svg": "https://flagcdn.com/re.svg"
+  }
+ },
+ {
+  "name": "Romania",
+  "alpha2Code": "RO",
+  "nativeName": "România",
+  "population": 19286123,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": "Bucharest",
+  "topLevelDomain": [
+   ".ro"
+  ],
+  "translations": {
+   "es": "Rumania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ro.png",
+   "svg": "https://flagcdn.com/ro.svg"
+  }
+ },
+ {
+  "name": "Russian Federation",
+  "alpha2Code": "RU",
+  "nativeName": "Россия",
+  "population": 144104080,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": "Moscow",
+  "topLevelDomain": [
+   ".ru"
+  ],
+  "translations": {
+   "es": "Rusia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ru.png",
+   "svg": "https://flagcdn.com/ru.svg"
+  }
+ },
+ {
+  "name": "Rwanda",
+  "alpha2Code": "RW",
+  "nativeName": "Rwanda",
+  "population": 12952209,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Kigali",
+  "topLevelDomain": [
+   ".rw"
+  ],
+  "translations": {
+   "es": "Ruanda"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/rw.png",
+   "svg": "https://flagcdn.com/rw.svg"
+  }
+ },
+ {
+  "name": "Saint Barthélemy",
+  "alpha2Code": "BL",
+  "nativeName": "Saint-Barthélemy",
+  "population": 9417,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Gustavia",
+  "topLevelDomain": [
+   ".bl"
+  ],
+  "translations": {
+   "es": "San Bartolomé"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bl.png",
+   "svg": "https://flagcdn.com/bl.svg"
+  }
+ },
+ {
+  "name": "Saint Helena, Ascension and Tristan da Cunha",
+  "alpha2Code": "SH",
+  "nativeName": "Saint Helena",
+  "population": 4255,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Jamestown",
+  "topLevelDomain": [
+   ".sh"
+  ],
+  "translations": {
+   "es": "Santa Helena"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sh.png",
+   "svg": "https://flagcdn.com/sh.svg"
+  }
+ },
+ {
+  "name": "Saint Kitts and Nevis",
+  "alpha2Code": "KN",
+  "nativeName": "Saint Kitts and Nevis",
+  "population": 53192,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Basseterre",
+  "topLevelDomain": [
+   ".kn"
+  ],
+  "translations": {
+   "es": "San Cristóbal y Nieves"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kn.png",
+   "svg": "https://flagcdn.com/kn.svg"
+  }
+ },
+ {
+  "name": "Saint Lucia",
+  "alpha2Code": "LC",
+  "nativeName": "Saint Lucia",
+  "population": 183629,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Castries",
+  "topLevelDomain": [
+   ".lc"
+  ],
+  "translations": {
+   "es": "Santa Lucía"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lc.png",
+   "svg": "https://flagcdn.com/lc.svg"
+  }
+ },
+ {
+  "name": "Saint Martin (French part)",
+  "alpha2Code": "MF",
+  "nativeName": "Saint-Martin",
+  "population": 38659,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Marigot",
+  "topLevelDomain": [
+   ".mf",
+   ".fr",
+   ".gp"
+  ],
+  "translations": {
+   "es": "Saint Martin"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mf.png",
+   "svg": "https://flagcdn.com/mf.svg"
+  }
+ },
+ {
+  "name": "Saint Pierre and Miquelon",
+  "alpha2Code": "PM",
+  "nativeName": "Saint-Pierre-et-Miquelon",
+  "population": 6069,
+  "region": "Americas",
+  "subregion": "Northern America",
+  "capital": "Saint-Pierre",
+  "topLevelDomain": [
+   ".pm"
+  ],
+  "translations": {
+   "es": "San Pedro y Miquelón"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pm.png",
+   "svg": "https://flagcdn.com/pm.svg"
+  }
+ },
+ {
+  "name": "Saint Vincent and the Grenadines",
+  "alpha2Code": "VC",
+  "nativeName": "Saint Vincent and the Grenadines",
+  "population": 110947,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Kingstown",
+  "topLevelDomain": [
+   ".vc"
+  ],
+  "translations": {
+   "es": "San Vicente y Granadinas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/vc.png",
+   "svg": "https://flagcdn.com/vc.svg"
+  }
+ },
+ {
+  "name": "Samoa",
+  "alpha2Code": "WS",
+  "nativeName": "Samoa",
+  "population": 198410,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": "Apia",
+  "topLevelDomain": [
+   ".ws"
+  ],
+  "translations": {
+   "es": "Samoa"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ws.png",
+   "svg": "https://flagcdn.com/ws.svg"
+  }
+ },
+ {
+  "name": "San Marino",
+  "alpha2Code": "SM",
+  "nativeName": "San Marino",
+  "population": 33938,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "City of San Marino",
+  "topLevelDomain": [
+   ".sm"
+  ],
+  "translations": {
+   "es": "San Marino"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sm.png",
+   "svg": "https://flagcdn.com/sm.svg"
+  }
+ },
+ {
+  "name": "Sao Tome and Principe",
+  "alpha2Code": "ST",
+  "nativeName": "São Tomé e Príncipe",
+  "population": 219161,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": "São Tomé",
+  "topLevelDomain": [
+   ".st"
+  ],
+  "translations": {
+   "es": "Santo Tomé y Príncipe"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/st.png",
+   "svg": "https://flagcdn.com/st.svg"
+  }
+ },
+ {
+  "name": "Saudi Arabia",
+  "alpha2Code": "SA",
+  "nativeName": "العربية السعودية",
+  "population": 34813867,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Riyadh",
+  "topLevelDomain": [
+   ".sa"
+  ],
+  "translations": {
+   "es": "Arabia Saudí"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sa.png",
+   "svg": "https://flagcdn.com/sa.svg"
+  }
+ },
+ {
+  "name": "Senegal",
+  "alpha2Code": "SN",
+  "nativeName": "Sénégal",
+  "population": 16743930,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Dakar",
+  "topLevelDomain": [
+   ".sn"
+  ],
+  "translations": {
+   "es": "Senegal"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sn.png",
+   "svg": "https://flagcdn.com/sn.svg"
+  }
+ },
+ {
+  "name": "Serbia",
+  "alpha2Code": "RS",
+  "nativeName": "Србија",
+  "population": 6908224,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Belgrade",
+  "topLevelDomain": [
+   ".rs"
+  ],
+  "translations": {
+   "es": "Serbia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/rs.png",
+   "svg": "https://flagcdn.com/rs.svg"
+  }
+ },
+ {
+  "name": "Seychelles",
+  "alpha2Code": "SC",
+  "nativeName": "Seychelles",
+  "population": 98462,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Victoria",
+  "topLevelDomain": [
+   ".sc"
+  ],
+  "translations": {
+   "es": "Seychelles"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sc.png",
+   "svg": "https://flagcdn.com/sc.svg"
+  }
+ },
+ {
+  "name": "Sierra Leone",
+  "alpha2Code": "SL",
+  "nativeName": "Sierra Leone",
+  "population": 7976985,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Freetown",
+  "topLevelDomain": [
+   ".sl"
+  ],
+  "translations": {
+   "es": "Sierra Leone"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sl.png",
+   "svg": "https://flagcdn.com/sl.svg"
+  }
+ },
+ {
+  "name": "Singapore",
+  "alpha2Code": "SG",
+  "nativeName": "Singapore",
+  "population": 5685807,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": "Singapore",
+  "topLevelDomain": [
+   ".sg"
+  ],
+  "translations": {
+   "es": "Singapur"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sg.png",
+   "svg": "https://flagcdn.com/sg.svg"
+  }
+ },
+ {
+  "name": "Sint Maarten (Dutch part)",
+  "alpha2Code": "SX",
+  "nativeName": "Sint Maarten",
+  "population": 40812,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Philipsburg",
+  "topLevelDomain": [
+   ".sx"
+  ],
+  "translations": {
+   "es": "Sint Maarten (Dutch part)"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sx.png",
+   "svg": "https://flagcdn.com/sx.svg"
+  }
+ },
+ {
+  "name": "Slovakia",
+  "alpha2Code": "SK",
+  "nativeName": "Slovensko",
+  "population": 5458827,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": "Bratislava",
+  "topLevelDomain": [
+   ".sk"
+  ],
+  "translations": {
+   "es": "República Eslovaca"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sk.png",
+   "svg": "https://flagcdn.com/sk.svg"
+  }
+ },
+ {
+  "name": "Slovenia",
+  "alpha2Code": "SI",
+  "nativeName": "Slovenija",
+  "population": 2100126,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Ljubljana",
+  "topLevelDomain": [
+   ".si"
+  ],
+  "translations": {
+   "es": "Eslovenia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/si.png",
+   "svg": "https://flagcdn.com/si.svg"
+  }
+ },
+ {
+  "name": "Solomon Islands",
+  "alpha2Code": "SB",
+  "nativeName": "Solomon Islands",
+  "population": 686878,
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "capital": "Honiara",
+  "topLevelDomain": [
+   ".sb"
+  ],
+  "translations": {
+   "es": "Islas Salomón"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sb.png",
+   "svg": "https://flagcdn.com/sb.svg"
+  }
+ },
+ {
+  "name": "Somalia",
+  "alpha2Code": "SO",
+  "nativeName": "Soomaaliya",
+  "population": 15893219,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Mogadishu",
+  "topLevelDomain": [
+   ".so"
+  ],
+  "translations": {
+   "es": "Somalia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/so.png",
+   "svg": "https://flagcdn.com/so.svg"
+  }
+ },
+ {
+  "name": "South Africa",
+  "alpha2Code": "ZA",
+  "nativeName": "South Africa",
+  "population": 59308690,
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "capital": "Pretoria",
+  "topLevelDomain": [
+   ".za"
+  ],
+  "translations": {
+   "es": "República de Sudáfrica"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/za.png",
+   "svg": "https://flagcdn.com/za.svg"
+  }
+ },
+ {
+  "name": "South Georgia and the South Sandwich Islands",
+  "alpha2Code": "GS",
+  "nativeName": "South Georgia",
+  "population": 30,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "King Edward Point",
+  "topLevelDomain": [
+   ".gs"
+  ],
+  "translations": {
+   "es": "Islas Georgias del Sur y Sandwich del Sur"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gs.png",
+   "svg": "https://flagcdn.com/gs.svg"
+  }
+ },
+ {
+  "name": "Korea (Republic of)",
+  "alpha2Code": "KR",
+  "nativeName": "대한민국",
+  "population": 51780579,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": "Seoul",
+  "topLevelDomain": [
+   ".kr"
+  ],
+  "translations": {
+   "es": "Corea del Sur"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kr.png",
+   "svg": "https://flagcdn.com/kr.svg"
+  }
+ },
+ {
+  "name": "South Sudan",
+  "alpha2Code": "SS",
+  "nativeName": "South Sudan",
+  "population": 11193729,
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "capital": "Juba",
+  "topLevelDomain": [
+   ".ss"
+  ],
+  "translations": {
+   "es": "Sudán del Sur"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ss.png",
+   "svg": "https://flagcdn.com/ss.svg"
+  }
+ },
+ {
+  "name": "Spain",
+  "alpha2Code": "ES",
+  "nativeName": "España",
+  "population": 47351567,
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "capital": "Madrid",
+  "topLevelDomain": [
+   ".es"
+  ],
+  "translations": {
+   "es": "España"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/es.png",
+   "svg": "https://flagcdn.com/es.svg"
+  }
+ },
+ {
+  "name": "Sri Lanka",
+  "alpha2Code": "LK",
+  "nativeName": "śrī laṃkāva",
+  "population": 21919000,
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "capital": "Sri Jayawardenepura Kotte",
+  "topLevelDomain": [
+   ".lk"
+  ],
+  "translations": {
+   "es": "Sri Lanka"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lk.png",
+   "svg": "https://flagcdn.com/lk.svg"
+  }
+ },
+ {
+  "name": "Sudan",
+  "alpha2Code": "SD",
+  "nativeName": "السودان",
+  "population": 43849269,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": "Khartoum",
+  "topLevelDomain": [
+   ".sd"
+  ],
+  "translations": {
+   "es": "Sudán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sd.png",
+   "svg": "https://flagcdn.com/sd.svg"
+  }
+ },
+ {
+  "name": "Suriname",
+  "alpha2Code": "SR",
+  "nativeName": "Suriname",
+  "population": 586634,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Paramaribo",
+  "topLevelDomain": [
+   ".sr"
+  ],
+  "translations": {
+   "es": "Surinam"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sr.png",
+   "svg": "https://flagcdn.com/sr.svg"
+  }
+ },
+ {
+  "name": "Svalbard and Jan Mayen",
+  "alpha2Code": "SJ",
+  "nativeName": "Svalbard og Jan Mayen",
+  "population": 2562,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Longyearbyen",
+  "topLevelDomain": [
+   ".sj"
+  ],
+  "translations": {
+   "es": "Islas Svalbard y Jan Mayen"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sj.png",
+   "svg": "https://flagcdn.com/sj.svg"
+  }
+ },
+ {
+  "name": "Eswatini",
+  "alpha2Code": "SZ",
+  "nativeName": "eSwatini",
+  "population": 1160164,
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "capital": "Mbabane",
+  "topLevelDomain": [
+   ".sz"
+  ],
+  "translations": {
+   "es": "Suazilandia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sz.png",
+   "svg": "https://flagcdn.com/sz.svg"
+  }
+ },
+ {
+  "name": "Sweden",
+  "alpha2Code": "SE",
+  "nativeName": "Sverige",
+  "population": 10353442,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "Stockholm",
+  "topLevelDomain": [
+   ".se"
+  ],
+  "translations": {
+   "es": "Suecia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/se.png",
+   "svg": "https://flagcdn.com/se.svg"
+  }
+ },
+ {
+  "name": "Switzerland",
+  "alpha2Code": "CH",
+  "nativeName": "Schweiz",
+  "population": 8636896,
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "capital": "Bern",
+  "topLevelDomain": [
+   ".ch"
+  ],
+  "translations": {
+   "es": "Suiza"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ch.png",
+   "svg": "https://flagcdn.com/ch.svg"
+  }
+ },
+ {
+  "name": "Syrian Arab Republic",
+  "alpha2Code": "SY",
+  "nativeName": "سوريا",
+  "population": 17500657,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Damascus",
+  "topLevelDomain": [
+   ".sy"
+  ],
+  "translations": {
+   "es": "Siria"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sy.png",
+   "svg": "https://flagcdn.com/sy.svg"
+  }
+ },
+ {
+  "name": "Taiwan",
+  "alpha2Code": "TW",
+  "nativeName": "臺灣",
+  "population": 23503349,
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "capital": "Taipei",
+  "topLevelDomain": [
+   ".tw"
+  ],
+  "translations": {
+   "es": "Taiwán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tw.png",
+   "svg": "https://flagcdn.com/tw.svg"
+  }
+ },
+ {
+  "name": "Tajikistan",
+  "alpha2Code": "TJ",
+  "nativeName": "Тоҷикистон",
+  "population": 9537642,
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "capital": "Dushanbe",
+  "topLevelDomain": [
+   ".tj"
+  ],
+  "translations": {
+   "es": "Tayikistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tj.png",
+   "svg": "https://flagcdn.com/tj.svg"
+  }
+ },
+ {
+  "name": "Tanzania, United Republic of",
+  "alpha2Code": "TZ",
+  "nativeName": "Tanzania",
+  "population": 59734213,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Dodoma",
+  "topLevelDomain": [
+   ".tz"
+  ],
+  "translations": {
+   "es": "Tanzania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tz.png",
+   "svg": "https://flagcdn.com/tz.svg"
+  }
+ },
+ {
+  "name": "Thailand",
+  "alpha2Code": "TH",
+  "nativeName": "ประเทศไทย",
+  "population": 69799978,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": "Bangkok",
+  "topLevelDomain": [
+   ".th"
+  ],
+  "translations": {
+   "es": "Tailandia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/th.png",
+   "svg": "https://flagcdn.com/th.svg"
+  }
+ },
+ {
+  "name": "Timor-Leste",
+  "alpha2Code": "TL",
+  "nativeName": "Timor-Leste",
+  "population": 1318442,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": "Dili",
+  "topLevelDomain": [
+   ".tl"
+  ],
+  "translations": {
+   "es": "Timor Oriental"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tl.png",
+   "svg": "https://flagcdn.com/tl.svg"
+  }
+ },
+ {
+  "name": "Togo",
+  "alpha2Code": "TG",
+  "nativeName": "Togo",
+  "population": 8278737,
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "capital": "Lomé",
+  "topLevelDomain": [
+   ".tg"
+  ],
+  "translations": {
+   "es": "Togo"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tg.png",
+   "svg": "https://flagcdn.com/tg.svg"
+  }
+ },
+ {
+  "name": "Tokelau",
+  "alpha2Code": "TK",
+  "nativeName": "Tokelau",
+  "population": 1411,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": "Fakaofo",
+  "topLevelDomain": [
+   ".tk"
+  ],
+  "translations": {
+   "es": "Islas Tokelau"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tk.png",
+   "svg": "https://flagcdn.com/tk.svg"
+  }
+ },
+ {
+  "name": "Tonga",
+  "alpha2Code": "TO",
+  "nativeName": "Tonga",
+  "population": 105697,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": "Nuku'alofa",
+  "topLevelDomain": [
+   ".to"
+  ],
+  "translations": {
+   "es": "Tonga"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/to.png",
+   "svg": "https://flagcdn.com/to.svg"
+  }
+ },
+ {
+  "name": "Trinidad and Tobago",
+  "alpha2Code": "TT",
+  "nativeName": "Trinidad and Tobago",
+  "population": 1399491,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Port of Spain",
+  "topLevelDomain": [
+   ".tt"
+  ],
+  "translations": {
+   "es": "Trinidad y Tobago"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tt.png",
+   "svg": "https://flagcdn.com/tt.svg"
+  }
+ },
+ {
+  "name": "Tunisia",
+  "alpha2Code": "TN",
+  "nativeName": "تونس",
+  "population": 11818618,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": "Tunis",
+  "topLevelDomain": [
+   ".tn"
+  ],
+  "translations": {
+   "es": "Túnez"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tn.png",
+   "svg": "https://flagcdn.com/tn.svg"
+  }
+ },
+ {
+  "name": "Turkey",
+  "alpha2Code": "TR",
+  "nativeName": "Türkiye",
+  "population": 84339067,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Ankara",
+  "topLevelDomain": [
+   ".tr"
+  ],
+  "translations": {
+   "es": "Turquía"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tr.png",
+   "svg": "https://flagcdn.com/tr.svg"
+  }
+ },
+ {
+  "name": "Turkmenistan",
+  "alpha2Code": "TM",
+  "nativeName": "Türkmenistan",
+  "population": 6031187,
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "capital": "Ashgabat",
+  "topLevelDomain": [
+   ".tm"
+  ],
+  "translations": {
+   "es": "Turkmenistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tm.png",
+   "svg": "https://flagcdn.com/tm.svg"
+  }
+ },
+ {
+  "name": "Turks and Caicos Islands",
+  "alpha2Code": "TC",
+  "nativeName": "Turks and Caicos Islands",
+  "population": 38718,
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "capital": "Cockburn Town",
+  "topLevelDomain": [
+   ".tc"
+  ],
+  "translations": {
+   "es": "Islas Turks y Caicos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tc.png",
+   "svg": "https://flagcdn.com/tc.svg"
+  }
+ },
+ {
+  "name": "Tuvalu",
+  "alpha2Code": "TV",
+  "nativeName": "Tuvalu",
+  "population": 11792,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": "Funafuti",
+  "topLevelDomain": [
+   ".tv"
+  ],
+  "translations": {
+   "es": "Tuvalu"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tv.png",
+   "svg": "https://flagcdn.com/tv.svg"
+  }
+ },
+ {
+  "name": "Uganda",
+  "alpha2Code": "UG",
+  "nativeName": "Uganda",
+  "population": 45741000,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Kampala",
+  "topLevelDomain": [
+   ".ug"
+  ],
+  "translations": {
+   "es": "Uganda"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ug.png",
+   "svg": "https://flagcdn.com/ug.svg"
+  }
+ },
+ {
+  "name": "Ukraine",
+  "alpha2Code": "UA",
+  "nativeName": "Україна",
+  "population": 44134693,
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "capital": "Kyiv",
+  "topLevelDomain": [
+   ".ua"
+  ],
+  "translations": {
+   "es": "Ucrania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ua.png",
+   "svg": "https://flagcdn.com/ua.svg"
+  }
+ },
+ {
+  "name": "United Arab Emirates",
+  "alpha2Code": "AE",
+  "nativeName": "دولة الإمارات العربية المتحدة",
+  "population": 9890400,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Abu Dhabi",
+  "topLevelDomain": [
+   ".ae"
+  ],
+  "translations": {
+   "es": "Emiratos Árabes Unidos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ae.png",
+   "svg": "https://flagcdn.com/ae.svg"
+  }
+ },
+ {
+  "name": "United Kingdom of Great Britain and Northern Ireland",
+  "alpha2Code": "GB",
+  "nativeName": "United Kingdom",
+  "population": 67215293,
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "capital": "London",
+  "topLevelDomain": [
+   ".uk"
+  ],
+  "translations": {
+   "es": "Reino Unido"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gb.png",
+   "svg": "https://flagcdn.com/gb.svg"
+  }
+ },
+ {
+  "name": "United States of America",
+  "alpha2Code": "US",
+  "nativeName": "United States",
+  "population": 329484123,
+  "region": "Americas",
+  "subregion": "Northern America",
+  "capital": "Washington, D.C.",
+  "topLevelDomain": [
+   ".us"
+  ],
+  "translations": {
+   "es": "Estados Unidos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/us.png",
+   "svg": "https://flagcdn.com/us.svg"
+  }
+ },
+ {
+  "name": "Uruguay",
+  "alpha2Code": "UY",
+  "nativeName": "Uruguay",
+  "population": 3473727,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Montevideo",
+  "topLevelDomain": [
+   ".uy"
+  ],
+  "translations": {
+   "es": "Uruguay"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/uy.png",
+   "svg": "https://flagcdn.com/uy.svg"
+  }
+ },
+ {
+  "name": "Uzbekistan",
+  "alpha2Code": "UZ",
+  "nativeName": "O‘zbekiston",
+  "population": 34232050,
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "capital": "Tashkent",
+  "topLevelDomain": [
+   ".uz"
+  ],
+  "translations": {
+   "es": "Uzbekistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/uz.png",
+   "svg": "https://flagcdn.com/uz.svg"
+  }
+ },
+ {
+  "name": "Vanuatu",
+  "alpha2Code": "VU",
+  "nativeName": "Vanuatu",
+  "population": 307150,
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "capital": "Port Vila",
+  "topLevelDomain": [
+   ".vu"
+  ],
+  "translations": {
+   "es": "Vanuatu"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/vu.png",
+   "svg": "https://flagcdn.com/vu.svg"
+  }
+ },
+ {
+  "name": "Venezuela (Bolivarian Republic of)",
+  "alpha2Code": "VE",
+  "nativeName": "Venezuela",
+  "population": 28435943,
+  "region": "Americas",
+  "subregion": "South America",
+  "capital": "Caracas",
+  "topLevelDomain": [
+   ".ve"
+  ],
+  "translations": {
+   "es": "Venezuela"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ve.png",
+   "svg": "https://flagcdn.com/ve.svg"
+  }
+ },
+ {
+  "name": "Vietnam",
+  "alpha2Code": "VN",
+  "nativeName": "Việt Nam",
+  "population": 97338583,
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "capital": "Hanoi",
+  "topLevelDomain": [
+   ".vn"
+  ],
+  "translations": {
+   "es": "Vietnam"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/vn.png",
+   "svg": "https://flagcdn.com/vn.svg"
+  }
+ },
+ {
+  "name": "Wallis and Futuna",
+  "alpha2Code": "WF",
+  "nativeName": "Wallis et Futuna",
+  "population": 11750,
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "capital": "Mata-Utu",
+  "topLevelDomain": [
+   ".wf"
+  ],
+  "translations": {
+   "es": "Wallis y Futuna"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/wf.png",
+   "svg": "https://flagcdn.com/wf.svg"
+  }
+ },
+ {
+  "name": "Western Sahara",
+  "alpha2Code": "EH",
+  "nativeName": "الصحراء الغربية",
+  "population": 510713,
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "capital": "El Aaiún",
+  "topLevelDomain": [
+   ".eh"
+  ],
+  "translations": {
+   "es": "Sahara Occidental"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/eh.png",
+   "svg": "https://flagcdn.com/eh.svg"
+  }
+ },
+ {
+  "name": "Yemen",
+  "alpha2Code": "YE",
+  "nativeName": "اليَمَن",
+  "population": 29825968,
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "capital": "Sana'a",
+  "topLevelDomain": [
+   ".ye"
+  ],
+  "translations": {
+   "es": "Yemen"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ye.png",
+   "svg": "https://flagcdn.com/ye.svg"
+  }
+ },
+ {
+  "name": "Zambia",
+  "alpha2Code": "ZM",
+  "nativeName": "Zambia",
+  "population": 18383956,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Lusaka",
+  "topLevelDomain": [
+   ".zm"
+  ],
+  "translations": {
+   "es": "Zambia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/zm.png",
+   "svg": "https://flagcdn.com/zm.svg"
+  }
+ },
+ {
+  "name": "Zimbabwe",
+  "alpha2Code": "ZW",
+  "nativeName": "Zimbabwe",
+  "population": 14862927,
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "capital": "Harare",
+  "topLevelDomain": [
+   ".zw"
+  ],
+  "translations": {
+   "es": "Zimbabue"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/zw.png",
+   "svg": "https://flagcdn.com/zw.svg"
+  }
+ }
+]
